@@ -40,10 +40,14 @@ python -m http.server 3000
 
 ## GitHub Pages 배포
 
-1. GitHub에 저장소를 만들고 이 폴더를 `main` 브랜치에 push합니다. `index.html` 이 **저장소 루트**에 있어야 합니다.
-2. 저장소 **Settings → Pages**
-3. **Build and deployment → Source:** Deploy from a branch
-4. **Branch:** `main` · **Folder:** `/ (root)`
-5. 1–2분 후 `https://<GitHub사용자명>.github.io/<저장소이름>/` 에서 확인합니다.
+**원격 저장소:** https://github.com/snobkid1957-dot/my-portfolio
 
-이후 `main`에 push할 때마다 사이트가 자동으로 갱신됩니다.
+1. 저장소 **Settings → Pages**
+2. **Build and deployment → Source:** **GitHub Actions** (권장)  
+   - `main`에 push하면 [`.github/workflows/github-pages.yml`](.github/workflows/github-pages.yml) 이 자동 배포합니다.
+3. 또는 Source를 **Deploy from a branch** → `main` / `/ (root)` 로 선택해도 됩니다.
+
+사이트 URL: **https://snobkid1957-dot.github.io/my-portfolio/**  
+(첫 배포 후 1–2분 정도 걸릴 수 있습니다.)
+
+이후 `main`에 push할 때마다 사이트가 갱신됩니다.
